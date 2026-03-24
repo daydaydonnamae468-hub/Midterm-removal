@@ -1,0 +1,147 @@
+
+:root {
+    --primary-color: #00adb5;
+    --secondary-color: #222831;
+    --bg-color: #f5f5f5;
+    --text-color: #333;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+
+nav {
+    width: 100%;
+    background: var(--secondary-color);
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px;
+}
+
+
+nav a:hover {
+    background: var(--primary-color);
+    border-radius: 5px;
+}
+
+
+#hero {
+    height: 100vh;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 20px;
+}
+
+.title {
+    margin: 10px 0;
+}
+
+
+.btn {
+    padding: 10px 20px;
+    background: white;
+    color: var(--secondary-color);
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+
+section {
+    padding: 30px 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+}
+
+
+.job {
+    margin-bottom: 20px;
+}
+
+
+#skills ul {
+    list-style: square;
+    padding-left: 20px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+input:focus, textarea:focus {
+    outline: none;
+    border: 1px solid var(--primary-color);
+}
+
+
+button {
+    padding: 10px;
+    background: var(--primary-color);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--secondary-color);
+}
+
+
+footer {
+    background: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
